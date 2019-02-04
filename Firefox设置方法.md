@@ -20,7 +20,7 @@
 
 ![证书管理器](https://i.loli.net/2018/12/08/5c0ba3769f548.png)
 
-7. 到Accesser的`CERT`文件夹下，选择`root.crt`打开。
+7. 到Accesser的`CERT`文件夹下，选择`root.crt`打开。如果您使用的一键程序，可以在[网页](http://localhost:7654/)中选择**打开程序目录**以确定证书位置。
 
 ![选择证书](https://i.loli.net/2018/12/08/5c0ba3769db1d.png)
 
