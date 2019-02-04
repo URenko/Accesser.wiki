@@ -1,4 +1,4 @@
-1. 安装并启动`start.bat`，待`server started at 127.0.0.1:7654`出现则启动正常。
+1. 启动程序，待`server started at 127.0.0.1:7655`出现则启动正常。
 
 2. 打开Firefox的选项。
 
