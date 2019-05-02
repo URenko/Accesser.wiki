@@ -10,18 +10,14 @@ A: 请先查看[Firefox设置方法](https://github.com/URenko/Accesser/wiki/Fir
 A: 首先请确认在启动时询问是否安装此证书的提示框内选择了是。
 - 如果问题依旧，先按如下方法**卸载证书**：  
 按<kbd>Win</kbd>+<kbd>R</kbd>打开“运行”，输入`certmgr.msc`确定以打开**证书管理单元-当前用户**，  
-![](https://i.loli.net/2019/04/20/5cba868282116.png)
+![](https://i.loli.net/2019/04/20/5cba868282116.png)  
 在**个人>证书**和**受信任的根证书颁发机构>证书**这两个条目下寻找带有Accesser字样的证书并右键删除。  
 ![](https://i.loli.net/2019/04/20/5cba84cceb086.png)![](https://i.loli.net/2019/04/20/5cba852ae1e89.png)
 - 接下来重新**导入证书**：
-1. 点击Accesser控制台中的“导入证书”以下载证书（如果不是Firefox的话）；
-2. 右键该证书→安装证书；  
-![](https://i.loli.net/2019/04/20/5cba85ab4bb9e.png)
-3. 储存位置选择“当前用户”，下一步；  
-![](https://i.loli.net/2019/04/20/5cba85efcb823.png)
-4. 选择“将所有证书都放入下列储存”，“浏览”→选择“个人”，下一步→完成；
-![](https://i.loli.net/2019/04/20/5cba86bb0eefc.png)
-5. 重复上面的2~4，但是4中“浏览”→选择“受信任的根证书颁发机构”。
+1. 点击Accesser控制台中的“打开程序目录”打开程序真正所在的文件夹；
+2. 打开`CERT`这个目录，你应该能看到一个`root.pfx`文件；  
+3. 在地址栏输入`cmd`，回车以打开工作在此目录的命令提示符（较老的操作系统可以先打开命令提示符再CD到此处）；
+4. 输入`CertUtil -f -user -p "" -importPFX My root.pfx`回车，此时有一个询问是否安装此证书的提示框，选择**是**即可。
 
 #### Q: 我想在Android上用。
 A: 目前我们尚未开发Android程序，可采用电脑开热点的方法。确保电脑上可使用后，设置Android的PAC代理为`http://电脑的局域网IP:7654/pac`，右键导出证书另存为后，在Android中导入信任即可。
