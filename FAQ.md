@@ -28,7 +28,7 @@ A: 首先请确认在启动时询问是否安装此证书的提示框内选择�
 使用命令行参数`--notimportca`或`config.json`中的`importca`选项（详见[设置说明](https://github.com/URenko/Accesser/wiki/设置说明)）来阻止自动导入证书，然后手动信任根证书（可参考[这里](https://www.cnblogs.com/lisa090818/p/4276031.html)），位于`CERT/root.crt`。
 
 #### Q: 我想在Android上用。
-A: 目前我们尚未开发Android程序，但是安装以下方法也可以实现在安卓上使用：
+A: 目前我们尚未开发Android程序，但是按照以下方法也可以实现在安卓上使用：
 ##### 方法一
 电脑开热点。确保电脑上可使用后，设置Android的PAC代理为`http://电脑的局域网IP:7654/pac`，右键导出证书另存为后，在Android中导入信任即可。
 ##### 方法二
