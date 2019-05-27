@@ -24,9 +24,15 @@ A: 首先请确认在启动时询问是否安装此证书的提示框内选择�
 2. 打开`CERT`这个目录，你应该能看到一个`root.pfx`文件；  
 3. 在地址栏输入`cmd`，回车以打开工作在此目录的命令提示符（较老的操作系统可以先打开命令提示符再CD到此处）；
 4. 输入`CertUtil -f -user -p "" -importPFX My root.pfx`回车，此时有一个询问是否安装此证书的提示框，选择**是**即可。
+- 如果还是不行:  
+使用命令行参数`--notimportca`或`config.json`中的`importca`选项（详见[设置说明](https://github.com/URenko/Accesser/wiki/设置说明)）来阻止自动导入证书，然后手动信任根证书（可参考[这里](https://www.cnblogs.com/lisa090818/p/4276031.html)），位于`CERT/root.crt`。
 
 #### Q: 我想在Android上用。
-A: 目前我们尚未开发Android程序，可采用电脑开热点的方法。确保电脑上可使用后，设置Android的PAC代理为`http://电脑的局域网IP:7654/pac`，右键导出证书另存为后，在Android中导入信任即可。
+A: 目前我们尚未开发Android程序，但是安装以下方法也可以实现在安卓上使用：
+##### 方法一
+电脑开热点。确保电脑上可使用后，设置Android的PAC代理为`http://电脑的局域网IP:7654/pac`，右键导出证书另存为后，在Android中导入信任即可。
+##### 方法二
+使用Termux，这样无需电脑，具体可结合搜索引擎和[#41](https://github.com/URenko/Accesser/issues/41)来尝试。
 
 #### Q: 说好的下一版本呢？
 A: 咕咕咕...
