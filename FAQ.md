@@ -32,7 +32,7 @@ A: 目前我们尚未开发Android程序，但是按照以下方法也可以实�
 ##### 方法一
 电脑开热点。确保电脑上可使用后，设置Android的PAC代理为`http://电脑的局域网IP:7654/pac`，右键导出证书另存为后，在Android中导入信任即可。
 ##### 方法二
-使用Termux，这样无需电脑，具体可结合搜索引擎和[#41](https://github.com/URenko/Accesser/issues/41)来尝试。
+使用Termux，这样无需电脑，具体可结合搜索引擎和[#41](https://github.com/URenko/Accesser/issues/41)、[#65](https://github.com/URenko/Accesser/issues/65)来尝试。
 
 #### Q: 说好的下一版本呢？
 A: 咕咕咕...
