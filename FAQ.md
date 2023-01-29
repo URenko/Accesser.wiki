@@ -20,12 +20,11 @@ A: 首先请确认在启动时询问是否安装此证书的提示框内选择�
 在**个人>证书**和**受信任的根证书颁发机构>证书**这两个条目下寻找带有Accesser字样的证书并右键删除。  
 ![](https://i.loli.net/2019/04/20/5cba84cceb086.png)![](https://i.loli.net/2019/04/20/5cba852ae1e89.png)
 - 接下来重新**导入证书**：
-1. 点击Accesser控制台中的“打开程序目录”打开程序真正所在的文件夹；
-2. 打开`CERT`这个目录，你应该能看到一个`root.pfx`文件；  
-3. 在地址栏输入`cmd`，回车以打开工作在此目录的命令提示符（较老的操作系统可以先打开命令提示符再CD到此处）；
-4. 输入`CertUtil -f -user -p "" -importPFX My root.pfx`回车，此时有一个询问是否安装此证书的提示框，选择**是**即可。
+1. 下载`http://localhost:7654/CERT/root.pfx`（这里的地址和端口用默认值来演示，如果修改过请用对应值）；  
+2. 在地址栏输入`cmd`，回车以打开工作在下载目录的命令提示符（较老的操作系统可以先打开命令提示符再CD到此处）；
+3. 输入`CertUtil -f -user -p "" -importPFX My root.pfx`回车，此时有一个询问是否安装此证书的提示框，选择**是**即可。
 - 如果还是不行:  
-使用命令行参数`--notimportca`或`config.json`中的`importca`选项（详见[设置说明](https://github.com/URenko/Accesser/wiki/设置说明)）来阻止自动导入证书，然后手动信任根证书（可参考[这里](https://www.cnblogs.com/lisa090818/p/4276031.html)），位于`CERT/root.crt`。
+使用命令行参数`--notimportca`或`config.toml`中的`importca`选项来阻止自动导入证书，然后手动信任根证书`http://localhost:7654/CERT/root.crt`（可参考[这里](https://www.cnblogs.com/lisa090818/p/4276031.html)）。
 
 #### Q: 我想在Android上用。
 A: 目前我们尚未开发Android程序，但是按照以下方法也可以实现在安卓上使用：
@@ -35,4 +34,4 @@ A: 目前我们尚未开发Android程序，但是按照以下方法也可以实�
 使用Termux，这样无需电脑，具体可结合搜索引擎和[#41](https://github.com/URenko/Accesser/issues/41)、[#65](https://github.com/URenko/Accesser/issues/65)来尝试。
 
 #### Q: 说好的下一版本呢？
-A: 咕咕咕...
+A: ~~咕咕咕...~~
